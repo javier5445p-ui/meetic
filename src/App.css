@@ -1,0 +1,313 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: white;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.menu span {
+  margin: 0 10px;
+  cursor: pointer;
+}
+
+.logo {
+  color: #ff2d6f;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 100vh;
+  padding: 40px;
+}
+
+/* CARRUSEL GRANDE */
+.carrusel {
+  width: 500px;
+  height: 650px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.carrusel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* SECCIONES */
+.section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.gray {
+  background: #f5f5f5;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* TARJETA GRANDE */
+.tarjeta {
+  width: 350px;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+  margin: auto;
+}
+
+.tarjeta img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+.info {
+  padding: 15px;
+}
+
+/* BOTONES */
+.btn-main {
+  background: #ff2d6f;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-like {
+  background: #ff2d6f;
+  color: white;
+  padding: 15px;
+  border-radius: 50%;
+  margin: 10px;
+  border: none;
+}
+
+.btn-no {
+  background: #ccc;
+  padding: 15px;
+  border-radius: 50%;
+  border: none;
+}
+
+/* LOGIN */
+.auth-container {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-bg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: url("/img/4.jpg") center/cover;
+  filter: blur(5px) brightness(0.5);
+}
+
+.auth-card {
+  position: relative;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  width: 300px;
+  text-align: center;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+/* CHAT */
+.chat-box {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  max-width: 400px;
+  margin: auto;
+  text-align: left;
+}
+/* CONTROL GENERAL */
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+/* SECCIONES MÁS PRO */
+section {
+  padding: 80px 20px;
+}
+
+/* HERO MÁS RESPONSIVE */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  gap: 30px;
+  text-align: center;
+}
+
+/* CARRUSEL MÁS ADAPTABLE */
+.carrusel {
+  width: 350px;
+  height: 450px;
+}
+
+/* TARJETAS MÁS EQUILIBRADAS */
+.tarjeta {
+  width: 280px;
+}
+
+.tarjeta img {
+  height: 350px;
+}
+
+/* NAVBAR RESPONSIVE */
+.navbar {
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* BOTÓN NO SE CORTE */
+.btn-main {
+  white-space: nowrap;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .carrusel {
+    width: 90%;
+    height: 300px;
+  }
+}
+/* BOTÓN CHAT ROSA */
+.chat-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #ff2d6f;
+  color: white;
+  padding: 15px 18px;
+  border-radius: 15px;
+  font-size: 20px;
+  text-decoration: none;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+.chat-float:hover {
+  transform: scale(1.1);
+}
+/* SEPARAR LOGIN Y REGISTRO */
+#login, #registro {
+  height: 100vh;
+}
+/* BOTÓN CHAT */
+.chat-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #ff2d6f;
+  color: white;
+  padding: 15px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+/* VENTANA CHAT */
+.chat-box-float {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  width: 250px;
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+/* NAVBAR BIEN DISTRIBUIDO */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* MENÚ */
+.menu {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* ACCIONES (BOTONES) */
+.acciones {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* BOTONES */
+.btn-main {
+  background: #ff2d6f;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn-outline {
+  border: 2px solid #ff2d6f;
+  color: #ff2d6f;
+  padding: 8px 16px;
+  border-radius: 25px;
+  background: transparent;
+  cursor: pointer;
+  white-space: nowrap;
+}
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .menu {
+    justify-content: center;
+  }
+
+  .acciones {
+    justify-content: center;
+  }
+}
